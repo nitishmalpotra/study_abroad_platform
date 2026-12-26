@@ -200,7 +200,7 @@ export default function EMICalculatorPage() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.15 }}
-                className="card p-6 sticky top-24"
+                className="card p-6 sticky top-28"
               >
                 <h3 className="text-lg font-bold text-brand-900 mb-6">Your Loan Summary</h3>
 
