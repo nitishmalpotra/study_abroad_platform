@@ -141,7 +141,7 @@ export default function CountryDetailPage({ id }: { id: string }) {
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: true }}
-                className="card p-6 sticky top-24"
+                className="card p-6 sticky top-28"
               >
                 <h3 className="text-lg font-bold text-brand-900 mb-4">Quick Facts</h3>
                 <div className="space-y-4">
